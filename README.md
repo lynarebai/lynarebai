@@ -29,7 +29,7 @@ Hello, I'm Lyna, a final-year MSc student in Electrical Engineering at **DTU** a
 
 **Other projects**
 
-- **Thermal management (DTU Electro):** characterisation of miniature air-cooling actuators, debugging and redesign of a USB-C Power Delivery demo board in KiCad
+- **Thermal management (DTU Electro):** characterisation of miniature air-cooling actuators, debugging and revision of a USB-C Power Delivery demo board in KiCad
 - **Planar magnetics (DTU Electro):** rebuilding and characterisation of planar transformers for a DC-DC converter
 - **Power system design:** country-scale transmission grid designed and simulated in DIgSILENT PowerFactory
 
