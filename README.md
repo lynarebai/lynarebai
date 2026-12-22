@@ -22,7 +22,7 @@ Hello, I'm Lyna, a final-year MSc student in Electrical Engineering at **DTU** a
       </a>
       <br><b><a href="https://github.com/lynarebai/gnss-max-m10-board">GNSS module board</a></b>
       <br>4-layer u-blox MAX-M10 board: USB-C power, coin-cell backup, 50 Ω coplanar RF trace to a U.FL connector, full layout revision.
-      <br><sub>Altium Designer · RF layout · impedance control · JLCPCB rules</sub>
+      <br><sub>Altium Designer · RF layout · MAX-M10 </sub>
     </td>
   </tr>
   <tr>
