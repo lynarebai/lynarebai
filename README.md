@@ -17,6 +17,16 @@ Hello, I'm Lyna, a final-year MSc student in Electrical Engineering at **DTU** a
       <br><sub>Altium Designer · STM32 · RF layout · power budget</sub>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/lynarebai/gnss-max-m10-board">
+        <img src="https://github.com/lynarebai/gnss-max-m10-board/raw/main/images/pcb_3d.png" alt="GNSS module board">
+      </a>
+      <br><b><a href="https://github.com/lynarebai/gnss-max-m10-board">GNSS module board</a></b>
+      <br>4-layer u-blox MAX-M10 board: USB-C power, coin-cell backup, 50 Ω coplanar RF trace to a U.FL connector, full layout revision.
+      <br><sub>Altium Designer · RF layout · impedance control · JLCPCB rules</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/lynarebai/cleanroom-particle-monitoring">
         <img src="https://github.com/lynarebai/cleanroom-particle-monitoring/raw/main/images/correction_factors.png" alt="Clean room particle monitoring">
       </a>
@@ -24,9 +34,9 @@ Hello, I'm Lyna, a final-year MSc student in Electrical Engineering at **DTU** a
       <br>Wi-Fi monitoring units for a semi-clean room at CEKO Sensors: particle counts, T / RH / p, live dashboard, calibration against a reference counter.
       <br><sub>Raspberry Pi · Python · UART / I²C · sensor calibration</sub>
     </td>
+    <td width="50%" valign="top"></td>
   </tr>
 </table>
-
 **Other projects**
 
 - **Thermal management (DTU Electro):** characterisation of miniature air-cooling actuators, debugging and revision of a USB-C Power Delivery demo board in KiCad
