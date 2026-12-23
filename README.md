@@ -1,6 +1,6 @@
 Hello, I'm Lyna, a final-year MSc student in Electrical Engineering at **DTU** and **École Centrale de Lyon** (double degree). I work on PCB design, EMC and hardware bring-up, and I am looking for a full-time **hardware / electronics engineering** position from summer 2027.
 
-📍 Copenhagen, Denmark · 📄 [CV](CV_Lyna_Rebai_full_time.pdf) · 💼 [LinkedIn](https://www.linkedin.com/in/lyna-reba%C3%AF-a671372a0) · ✉️ rebai.lyna8@gmail.com
+📍 Copenhagen, Denmark · 📄 [CV](CV_Lyna_Rebai.pdf) · 💼 [LinkedIn](https://www.linkedin.com/in/lyna-reba%C3%AF-a671372a0) · ✉️ rebai.lyna8@gmail.com
 
 ---
 
